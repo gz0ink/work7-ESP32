@@ -1,4 +1,4 @@
-``c++
+``python
 #include "BluetoothSerial.h"
 
 BluetoothSerial SerialBT;
